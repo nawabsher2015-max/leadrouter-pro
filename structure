@@ -1,44 +1,8 @@
-leadrouter-pro/
-├── app/
-│   ├── globals.css
-│   ├── layout.tsx
-│   ├── admin/
-│   │   ├── signup/page.tsx       ← Temporary admin signup (auto-disable)
-│   │   ├── login/page.tsx
-│   │   ├── dashboard/page.tsx
-│   │   ├── agents/page.tsx
-│   │   └── calls/page.tsx
-│   ├── agent/
-│   │   ├── login/page.tsx
-│   │   ├── dashboard/page.tsx
-│   │   ├── calls/page.tsx
-│   │   └── calls/[id]/page.tsx
-│   ├── api/
-│   │   ├── availability-check/route.ts
-│   │   ├── calls/
-│   │   │   ├── webhook/route.ts
-│   │   │   ├── [id]/route.ts
-│   │   │   └── [id]/disposition/route.ts
-│   │   ├── agents/
-│   │   │   ├── me/availability/route.ts
-│   │   │   └── me/calls/route.ts
-│   │   └── admin/
-│   │       ├── agents/reset-password/route.ts
-│   │       └── agents/create/route.ts
-├── components/
-│   ├── Navbar.tsx
-│   ├── AdminSidebar.tsx
-│   ├── AvailabilityToggle.tsx
-│   ├── CallCard.tsx
-│   └── FormInput.tsx
-├── lib/
-│   ├── supabase-server.ts
-│   ├── supabase-client.ts
-│   ├── auth-utils.ts
-│   └── validate-admin-signup.ts
-├── middleware.ts
-├── tailwind.config.js
-├── postcss.config.js
-├── package.json
-├── tsconfig.json
-└── .env (not included)
+app/
+components/
+lib/
+middleware.ts
+tailwind.config.js
+postcss.config.js
+package.json
+tsconfig.json
